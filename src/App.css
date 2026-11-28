@@ -1,0 +1,635 @@
+
+/* ========================================
+   GLOW BEAUTY - DESIGN PRINCIPAL
+======================================== */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.app {
+  width: 100%;
+  overflow: hidden;
+  background: #fcf9f6;
+  color: #352a28;
+}
+
+/* Barra superior */
+
+.announcement {
+  padding: 11px 16px;
+  text-align: center;
+  background: #ead6d0;
+  color: #604943;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+/* Cabeçalho */
+
+.site-header {
+  max-width: 1400px;
+  min-height: 92px;
+  margin: auto;
+  padding: 18px 55px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  border-bottom: 1px solid #eee5df;
+  background: #fcf9f6;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  color: #392a27;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  line-height: 1.1;
+}
+
+.logo span {
+  color: #b77d80;
+  font-size: 12px;
+  letter-spacing: 5px;
+}
+
+.logo small {
+  margin-top: 7px;
+  font-family: Arial, sans-serif;
+  font-size: 8px;
+  font-weight: normal;
+  letter-spacing: 2px;
+  color: #99847d;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+}
+
+.main-nav a {
+  color: #554743;
+  font-size: 13px;
+  transition: color 0.2s;
+}
+
+.main-nav a:hover {
+  color: #b77d80;
+}
+
+.header-favorites {
+  font-size: 21px;
+  color: #a76d74;
+}
+
+.header-favorites span {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+/* Banner principal */
+
+.hero {
+  max-width: 1400px;
+  margin: auto;
+  padding: 75px 55px 90px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.hero-content {
+  max-width: 570px;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 20px;
+  color: #ad7d78;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  margin: 0 0 25px;
+  color: #3c2d29;
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 5vw, 68px);
+  font-weight: normal;
+  line-height: 1.12;
+  letter-spacing: -2px;
+}
+
+.hero h1 span {
+  color: #b77d80;
+  font-style: italic;
+}
+
+.hero-content p {
+  max-width: 450px;
+  margin-bottom: 32px;
+  color: #81736e;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.primary-button {
+  padding: 16px 28px;
+  border: none;
+  background: #a97878;
+  color: white;
+  font-size: 12px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.primary-button:hover {
+  background: #825c5d;
+  transform: translateY(-2px);
+}
+
+.hero-image {
+  position: relative;
+  height: 490px;
+  overflow: hidden;
+  background: #eadbd3;
+  border-radius: 180px 180px 12px 12px;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.hero-image-label {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  left: 20px;
+  padding: 18px;
+  background: rgba(252, 249, 246, 0.92);
+  text-align: center;
+}
+
+.hero-image-label span {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  letter-spacing: 3px;
+}
+
+.hero-image-label small {
+  display: block;
+  margin-top: 5px;
+  color: #8b7770;
+  font-size: 10px;
+}
+
+/* Catálogo */
+
+.catalog-section {
+  max-width: 1400px;
+  margin: auto;
+  padding: 75px 55px 100px;
+  background: #fff;
+}
+
+.section-heading {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 12px;
+}
+
+.section-heading h2,
+.about-section h2 {
+  margin: 0;
+  color: #3c2d29;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: normal;
+}
+
+.section-heading p {
+  margin-top: 13px;
+  color: #897b75;
+  font-size: 14px;
+}
+
+/* Pesquisa e categorias */
+
+.catalog-tools {
+  margin-bottom: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.catalog-tools input {
+  width: 320px;
+  max-width: 100%;
+  padding: 13px 16px;
+  border: 1px solid #e8dcd6;
+  border-radius: 3px;
+  outline: none;
+  background: #fcf9f6;
+  color: #352a28;
+  font-size: 13px;
+}
+
+.catalog-tools input:focus {
+  border-color: #b77d80;
+}
+
+.category-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.category {
+  padding: 10px 19px;
+  border: 1px solid #e7d9d3;
+  border-radius: 30px;
+  background: white;
+  color: #77645e;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.category:hover,
+.category.active {
+  border-color: #a97878;
+  background: #a97878;
+  color: white;
+}
+
+/* Grelha de produtos */
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px 25px;
+}
+
+.product-card {
+  min-width: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #f0e9e5;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(75, 49, 40, 0.08);
+}
+
+.product-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f7f2ee;
+}
+
+
+
+.product-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+
+
+.favorite-button {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  color: #b77d80;
+  font-size: 21px;
+  cursor: pointer;
+}
+
+.product-category {
+  position: absolute;
+  bottom: 13px;
+  left: 13px;
+  padding: 7px 12px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #705d56;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.product-info {
+  padding: 20px;
+}
+
+.product-brand {
+  color: #a9827c;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.product-info h3 {
+  margin: 9px 0 17px;
+  color: #44332e;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-weight: normal;
+}
+
+.product-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.product-bottom strong {
+  color: #795653;
+  font-size: 15px;
+}
+
+.details-button {
+  padding: 8px 12px;
+  border: 1px solid #dfcbc3;
+  background: transparent;
+  color: #795d56;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.details-button:hover {
+  background: #f5ece8;
+}
+
+.product-description {
+  margin-top: 15px;
+  color: #897b75;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.empty-state {
+  padding: 55px 20px;
+  text-align: center;
+  color: #77645e;
+}
+
+/* Sobre nós */
+
+.about-section {
+  padding: 85px 25px;
+  background: #f3e8e3;
+  text-align: center;
+}
+
+.about-section .eyebrow {
+  margin-bottom: 14px;
+}
+
+.about-section p {
+  max-width: 550px;
+  margin: 20px auto 0;
+  color: #806e67;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* Rodapé */
+
+.site-footer {
+  padding: 35px 20px;
+  background: #3e302d;
+  color: #fff;
+  text-align: center;
+}
+
+.site-footer strong {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  letter-spacing: 3px;
+}
+
+.site-footer p {
+  margin: 10px 0 0;
+  color: #d5bbb3;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* Responsividade: tablets */
+
+@media (max-width: 900px) {
+  .site-header {
+    padding: 20px 30px;
+  }
+
+  .hero {
+    padding: 55px 30px 70px;
+    gap: 35px;
+  }
+
+  .hero-image {
+    height: 400px;
+  }
+
+  .catalog-section {
+    padding: 65px 30px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Responsividade: telemóveis */
+
+@media (max-width: 600px) {
+  .announcement {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .site-header {
+    min-height: auto;
+    padding: 20px;
+    flex-wrap: wrap;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .main-nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .main-nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 55px 22px;
+    gap: 35px;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .hero-image {
+    height: 370px;
+    border-radius: 150px 150px 10px 10px;
+  }
+
+  .catalog-section {
+    padding: 60px 20px;
+  }
+
+  .catalog-tools {
+    align-items: stretch;
+  }
+
+  .catalog-tools input {
+    width: 100%;
+  }
+
+  .category-filters {
+    justify-content: center;
+  }
+
+  .category {
+    padding: 9px 13px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .product-image {
+    aspect-ratio: 4 / 4;
+  }
+
+  .about-section {
+    padding: 65px 22px;
+  }
+}
+
+/* Imagem de produto indisponível */
+
+.product-photo-placeholder {
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #f3e8e3;
+  color: #8b7770;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+/* ========================================
+   GLOW BEAUTY — NAVEGAÇÃO PREMIUM
+======================================== */
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.main-nav a,
+.main-nav button,
+.main-nav .nav-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 21px;
+
+  border: 1px solid #dfc5bd;
+  border-radius: 30px;
+
+  background: transparent;
+  color: #765650;
+
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+
+  text-decoration: none;
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.main-nav a:hover,
+.main-nav button:hover,
+.main-nav .nav-item:hover {
+  background: #a97878;
+  border-color: #a97878;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.main-nav a:focus-visible,
+.main-nav button:focus-visible,
+.main-nav .nav-item:focus-visible {
+  outline: 2px solid #a97878;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .main-nav {
+    gap: 9px;
+  }
+
+  .main-nav a,
+  .main-nav button,
+  .main-nav .nav-item {
+    padding: 9px 15px;
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,353 @@
+.admin-delete-button {
+  border-color: #c98b8b;
+  background: #fff;
+  color: #a34f4f;
+}
+
+.admin-delete-button:hover {
+  background: #fbefef;
+}
+
+.admin-form-error {
+  margin: 8px 0 0;
+  color: #a33d3d;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.admin-list-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.admin-search {
+  margin-bottom: 14px;
+}
+
+.admin-product-list {
+  max-height: 680px;
+  overflow-y: auto;
+  border-top: 1px solid #eee5df;
+}
+
+.admin-product-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eee5df;
+}
+
+.admin-product-data {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.admin-product-data strong {
+  overflow-wrap: anywhere;
+  color: #493631;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.admin-product-data span,
+.admin-product-data small {
+  color: #8a7770;
+  font-size: 11px;
+}
+
+.admin-row-actions {
+  flex-shrink: 0;
+  margin-top: 0;
+}
+
+.admin-row-actions button {
+  padding: 7px 10px;
+}
+
+.admin-empty {
+  padding: 20px 0;
+  color: #806f69;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .admin-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-product-list {
+    max-height: 520px;
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-page {
+    width: min(100% - 28px, 520px);
+    padding: 40px 0 60px;
+  }
+
+  .admin-panel {
+    padding: 18px;
+  }
+
+  .admin-product-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .main-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .main-nav .nav-item {
+    padding: 7px 8px;
+    font-size: 12px;
+  }
+}
+/* ========================================
+   CORREÇÃO DO FORMULÁRIO — RESPONSIVO
+======================================== */
+
+/* ========================================
+   FORMULÁRIO DE GESTÃO — RESPONSIVO
+======================================== */
+
+@media (max-width: 600px) {
+
+  .admin-panel {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .admin-form {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 8px !important;
+    width: 100% !important;
+  }
+
+  .admin-form > label {
+    display: block !important;
+    width: 100% !important;
+    margin: 6px 0 0 !important;
+    float: none !important;
+  }
+
+  .admin-form > input,
+  .admin-form > select,
+  .admin-form > textarea {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+  }
+
+  .admin-form-row {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  .admin-form-row > div {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 6px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  .admin-form-row label {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+  }
+
+  .admin-form-row input,
+  .admin-form-row select {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .admin-form-actions {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    width: 100% !important;
+  }
+
+  .admin-form-actions button {
+    width: 100% !important;
+    min-height: 42px;
+  }
+}
+
+/* Correção de largura — gestão mobile */
+@media (max-width: 600px) {
+
+  .admin-page,
+  .admin-layout,
+  .admin-panel,
+  .admin-list-heading,
+  .admin-product-list,
+  .admin-product-row,
+  .admin-product-data,
+  .admin-form-actions {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .admin-layout {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+  }
+
+  .admin-panel {
+    width: 100%;
+  }
+
+  .admin-list-heading {
+    flex-wrap: wrap;
+  }
+
+  .admin-product-list {
+    width: 100%;
+  }
+
+  .admin-product-row {
+    width: 100%;
+    align-items: stretch;
+  }
+
+  .admin-product-data {
+    width: 100%;
+  }
+
+  .admin-product-data strong {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .admin-panel p {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .admin-search {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .admin-form-actions,
+  .admin-form-actions button {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+}
+/* CORREÇÃO DA LISTA DE PRODUTOS EM TELEMÓVEIS */
+
+@media (max-width: 600px) {
+
+  .admin-page,
+  .admin-layout,
+  .admin-panel {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .admin-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .admin-list-heading {
+    min-width: 0;
+    flex-wrap: wrap;
+  }
+
+  .admin-search {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .admin-product-list {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+
+  .admin-product-row {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admin-product-data {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .admin-product-data strong {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .admin-row-actions {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 8px;
+  }
+}
+@media (max-width: 600px) {
+
+  .admin-list-heading {
+    display: block;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .admin-list-heading > div {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .admin-list-heading .admin-panel-description {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+  }
+
+}
