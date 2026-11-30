@@ -1,3 +1,145 @@
+/* Gestão de produtos */
+
+.admin-page {
+  width: min(1200px, 94%);
+  margin: 0 auto;
+  padding: 60px 0 80px;
+}
+
+.admin-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.admin-heading h1 {
+  font-family: Georgia, serif;
+  font-size: 40px;
+  font-weight: normal;
+  color: #493631;
+}
+
+.admin-heading p {
+  color: #897b75;
+  font-size: 14px;
+}
+
+.admin-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  align-items: start;
+  gap: 25px;
+}
+
+.admin-panel {
+  background: #fff;
+  border: 1px solid #e8dcd6;
+  padding: 28px;
+  border-radius: 8px;
+  min-width: 0;
+}
+
+.admin-panel h2 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 24px;
+  color: #493631;
+  margin: 0 0 12px;
+}
+
+.admin-panel-description {
+  font-size: 13px;
+  color: #897b75;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-form label {
+  font-size: 13px;
+  color: #765650;
+  font-weight: 500;
+}
+
+.admin-form input,
+.admin-form select,
+.admin-form textarea,
+.admin-search {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #e1d3cc;
+  border-radius: 4px;
+  background: #fcf9f6;
+  color: #493631;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.admin-form input:focus,
+.admin-form select:focus,
+.admin-form textarea:focus,
+.admin-search:focus {
+  border-color: #b77d80;
+}
+
+.admin-form textarea {
+  resize: vertical;
+}
+
+.admin-form-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.admin-form-row > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.admin-form-actions,
+.admin-row-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.admin-primary-button,
+.admin-secondary-button,
+.admin-delete-button {
+  padding: 11px 16px;
+  border: 1px solid #dfc5bd;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.admin-primary-button {
+  background: #a97878;
+  color: white;
+  border-color: #a97878;
+}
+
+.admin-primary-button:hover {
+  background: #825c5d;
+}
+
+.admin-secondary-button {
+  background: white;
+  color: #765650;
+}
+
+.admin-secondary-button:hover {
+  background: #f3e8e3;
+}
 .admin-delete-button {
   border-color: #c98b8b;
   background: #fff;
